@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "PUBLICATION_CANDIDATE_QA_PASS_NOT_YET_DEPLOYED",
+  "state": "PUBLIC_VERIFIED",
   "artifact_lifecycle": "post-review repair; not the untouched scored-run end state",
   "public_demo_url": "https://hechimatawashi.github.io/qwen3-8-flash-next-aquarium/",
   "files": [
@@ -136,5 +136,13 @@
       "sha256": "832c73a056c951d4a83393f5c57a166c6c735f0a3161239598c28cb7f1b619a0",
       "classification": "publisher rebuild from post-review source using Vite --base=./"
     }
-  ]
+  ],
+  "deployment": {
+    "provider": "GitHub Pages",
+    "url": "https://hechimatawashi.github.io/qwen3-8-flash-next-aquarium/",
+    "repository": "https://github.com/hechimatawashi/qwen3-8-flash-next-aquarium",
+    "initial_deploy_run": "https://github.com/hechimatawashi/qwen3-8-flash-next-aquarium/actions/runs/33280898994",
+    "http_status": 200,
+    "https_enforced": true
+  }
 }

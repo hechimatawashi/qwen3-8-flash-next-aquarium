@@ -10,5 +10,15 @@
     "place_palette_7_items": true,
     "view_and_new_tank_pass": true,
     "runtime_errors": 0
+  },
+  "state": "PUBLIC_VERIFIED",
+  "live_readback": {
+    "url": "https://hechimatawashi.github.io/qwen3-8-flash-next-aquarium/",
+    "http_200": true,
+    "fish_count": 14,
+    "feed_real_pointer_pass": true,
+    "place_palette_7_items": true,
+    "view_and_new_tank_pass": true,
+    "runtime_errors": 0
   }
 }
