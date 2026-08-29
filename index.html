@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#02101a" />
+  <title>LUMEN — Living Aquarium</title>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="scene"></canvas>
+    <div id="vignette"></div>
+  </div>
+
+  <header id="brand">
+    <div class="brand-mark"></div>
+    <div class="brand-text">
+      <h1>LUMEN</h1>
+      <p>living aquarium · biotope №7</p>
+    </div>
+  </header>
+
+  <div id="stats" aria-hidden="true">
+    <span id="stat-fish">0 fish</span>
+    <span class="dot">·</span>
+    <span id="stat-fed">0 fed</span>
+  </div>
+
+  <nav id="hud"></nav>
+  <div id="hint">drag to orbit · scroll to zoom · click to interact</div>
+
+  <div id="loading">
+    <div class="load-inner">
+      <div class="load-ripples"></div>
+      <p class="load-title">LUMEN</p>
+      <p class="load-sub">filling the tank…</p>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

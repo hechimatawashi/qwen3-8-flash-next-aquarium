@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "state": "PUBLICATION_CANDIDATE_QA_PASS_NOT_YET_DEPLOYED",
+  "artifact_lifecycle": "post-review repair; not the untouched scored-run end state",
+  "public_demo_url": "https://hechimatawashi.github.io/qwen3-8-flash-next-aquarium/",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 1039,
+      "sha256": "81f29345db91f65565094f15309dbfb473960f2cedff436bd35b9135d41f9fc5",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "package.json",
+      "bytes": 299,
+      "sha256": "7d444f4aecd2b3e7873db43910bab990c259a91c1ed2369e75500a4211b84e45",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 35218,
+      "sha256": "709a7e8eb366012bf489ad225debae6b4115688d3d84f1ff2f5186f71a987058",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/config.js",
+      "bytes": 1014,
+      "sha256": "c946041502d23b8171fc78c8b592ceae2bf5b13194d14420b1ec1288f2f40c64",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/decor.js",
+      "bytes": 12211,
+      "sha256": "8b4a5ccdc6b608b19ce20bc2b2b44aaa1f4bfa60034ece811e01f115fbded664",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/effects.js",
+      "bytes": 9098,
+      "sha256": "52dfda3a7ab0ccc04753a14721311668ba089e861fc140ae01494d8acef5e90d",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/environment.js",
+      "bytes": 14243,
+      "sha256": "758eea7537df47c03c31b999f402c6fe51480da0fc5b5e5d5fefa667265131b2",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/fish.js",
+      "bytes": 23825,
+      "sha256": "eef5e951499fdefbf5e0442988dcdc034beb7bb9016f538e32926544a020ccde",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 17958,
+      "sha256": "89e80381839501285055bcdb9644483a54b5fff69c8f9ee68b9832dbbf2c2c53",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/shaders.js",
+      "bytes": 8570,
+      "sha256": "b59669392e1eed48238cdc18481f8d843fff2357640e53aed0346e4bbe00867e",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 6109,
+      "sha256": "fbab92d3210206886d52d03db5db8f103e0fa108c2639dec52a7168dcf12a31f",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "src/ui.js",
+      "bytes": 4888,
+      "sha256": "1baa16af550680383d9295c6ab904c1baea2f0848fee6e115a440912b6211db1",
+      "classification": "post-review product source"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5067,
+      "sha256": "8d6308f5beb4c53a10f63c425242d3ed029f50b9b3671d98fdc21531352e73db",
+      "classification": "publisher addition"
+    },
+    {
+      "path": "EXPERIMENT.md",
+      "bytes": 1712,
+      "sha256": "56db53a395c25b1d3e3e5e9c8d0216cd4a25ca7b57b26e63dc278aaabeab45e2",
+      "classification": "publisher addition"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1088,
+      "sha256": "8bc25af1264c15ce4b1766bcdfa9897e1af0e416e8a63a3e906db78087cda820",
+      "classification": "publisher addition"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 470,
+      "sha256": "bf9f7416636ba76b16f20d7b135a8fda6d9fa927fa622d65290b823c110925dd",
+      "classification": "publisher addition"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 99,
+      "sha256": "5f0283a75494f9a9b061bac332b472f9aa965bc9a81c5843633782f7fc8f131e",
+      "classification": "publisher addition"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1119,
+      "sha256": "d8e5ca9766f3f948a9a6da9851e6e7b44114cbb2de069c35e6d33d3e2b99e559",
+      "classification": "publisher addition"
+    },
+    {
+      "path": "media/aquarium.png",
+      "bytes": 1548893,
+      "sha256": "5942bca054f45f9091cfefc70d3e7a8613c06b36bf06eec5731ea8c55061f337",
+      "classification": "publisher addition"
+    },
+    {
+      "path": "dist/assets/index-BVZpPZRn.js",
+      "bytes": 595771,
+      "sha256": "48347a31de84e556d66bf8b755e5537ca140352c4dbcdac1b4f1ae57b3a1b416",
+      "classification": "publisher rebuild from post-review source using Vite --base=./"
+    },
+    {
+      "path": "dist/assets/index-CplsH5ho.css",
+      "bytes": 4853,
+      "sha256": "6c523ac37b2ea84cd0a10d730afc05c8302bdef45bb38ede1046b9cfc264a8a1",
+      "classification": "publisher rebuild from post-review source using Vite --base=./"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 1138,
+      "sha256": "832c73a056c951d4a83393f5c57a166c6c735f0a3161239598c28cb7f1b619a0",
+      "classification": "publisher rebuild from post-review source using Vite --base=./"
+    }
+  ]
+}
